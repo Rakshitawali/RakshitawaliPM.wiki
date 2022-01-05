@@ -1,4 +1,3 @@
-|SI.NO|Student NAME|Student USN|
-|1|Rakshita Patgar|01fe21bec233|
-|2|Madhura M|01fe21bec229|
-|3|Madhushree Hegde|01fe21bec040|
+|1|SANNATHI|01FE21BEC238|
+|2|SHRIKANT|01FE21BEE105|
+|3|VINOD|01FE21BCS290|
